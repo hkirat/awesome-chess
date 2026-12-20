@@ -63,6 +63,7 @@ Websites
  - [chesstempo.com](http://chesstempo.com) - Online chess tactics training site.
  - [chessprogramming.wikispaces.com](https://chessprogramming.wikispaces.com/) - Repository of information about programming computers to play chess.
  - [freechess.org](http://freechess.org/) - The 'Free Internet Chess Server' (FICS) is one of the oldest Internet chess servers. There are lots of client applications for almost every device, operation system or webbrowser available.
+ - [scriptchess.com](https://scriptchess.com/) - Free chess improvement platform that analyzes your Chess.com and Lichess games to find your recurring weaknesses, then builds a personalized training plan and puzzles targeting them. Also includes a Stockfish-based engine, PGN/FEN tools, an endgame trainer and an opening explorer. No paywall.
 
 Boards
 ---
